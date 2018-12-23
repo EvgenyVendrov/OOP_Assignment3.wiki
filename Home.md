@@ -1,8 +1,9 @@
-#** Third assignment in object-oriented programming course, Ariel uni.**#
-System structure:
+#** Third assignment in object-oriented programming course, Ariel uni.**
+
+**System structure**:
 in this UML diagram you can see the GUI related classes on the left side, game related classes on the right side and the link between these two in the middle, i.e. "Game" class and "Map" class, downward you can see the "GpsCoord" class which used for operations performed on GPS coordinates, right- down side is where the "ShortestPathAlgo" class found - which is the algorithm responsible for pacman movement, i.e. the "movement simulation", and the helping class we created called "paired"- represents a pair of fruit and a robot connected by a path. 
 
-![](https://imgur.com/a/yni0DTE)
+![](https://imgur.com/PNcz0N7)
 
 
 
